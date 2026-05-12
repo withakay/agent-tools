@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Local Ultrareview"
+  short_description: "Run local Claude PR ultrareviews"
+  default_prompt: "Use $claude-local-ultrareview to run a local Claude ultrareview for PR 1234."

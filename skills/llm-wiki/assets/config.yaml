@@ -1,0 +1,15 @@
+wiki_root: <wiki_root>
+source_roots:
+  - docs
+exclude_globs:
+  - "<wiki_root>/**"
+write_boundary:
+  - "<wiki_root>/**"
+freshness_threshold_days: 1
+live_verification_mode: repo-only
+default_page_types:
+  - overview
+  - service
+  - node
+  - runbook
+  - concept
